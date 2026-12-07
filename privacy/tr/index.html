@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tenu Gizlilik Politikası</title><link rel="icon" href="/tenu/icon.png"><link rel="stylesheet" href="/tenu/style.css"></head>
+<body><header><a href="/tenu/" class="brand"><img src="/tenu/icon.png" alt="" width="32" height="32">Tenu</a>
+<nav><a href="/tenu/privacy/">English</a></nav></header>
+<main><h1>Tenu Gizlilik Politikası ve Aydınlatma Metni</h1>
+<p>Yürürlük tarihi: 7 Aralık 2026</p>
+<p>Tenu; iOS ve Android için gardırop, kombin ve giyim takibi uygulamasıdır. Bu metin, uygulamayı kullanırken verilerinize ne olduğunu anlatır ve 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) kapsamındaki aydınlatma yükümlülüğünü de karşılamayı amaçlar.</p>
+<h2>1. Kısaca</h2>
+<ul>
+<li>Fotoğraflarınız, parçalarınız, kombinleriniz, giyim günlüğünüz, fiyatlar ve notlar cihazınızda, şifreli bir veritabanında durur. Sunucumuz yoktur; bu veriler bize hiç ulaşmaz.</li>
+<li>Hesap ve oturum açma yoktur.</li>
+<li>Uygulamada analitik, reklam, izleme ya da çökme raporlama SDK'sı yoktur.</li>
+<li>Tenu fotoğraf kitaplığınızı taramaz. Yalnız sizin seçtiğiniz fotoğraf üzerinde çalışır ve onu cihazınızda işler.</li>
+<li>Uygulama internete yalnız 4. bölümde sayılan durumlarda bağlanır. Başlıcası hava tahminidir: yaklaşık konum, telefonunuzdan doğrudan Norveç Meteoroloji Enstitüsü'ne gider.</li>
+<li>Kişisel veri satmayız, paylaşmayız; reklam ya da model eğitimi için kullanmayız.</li>
+</ul>
+<h2>2. Veri sorumlusu</h2>
+<p>Tenu'yu Tenu ("biz") yayımlar. Burada anlatılan sınırlı işleme faaliyetleri bakımından, mevzuatın bizi veri sorumlusu saydığı ölçüde veri sorumlusu biziz.</p>
+<p>İletişim: <a href="https://github.com/Cankocacik/tenu/issues">https://github.com/Cankocacik/tenu/issues</a></p>
+<h2>3. Cihazınızda kalanlar</h2>
+<table>
+<thead>
+<tr>
+<th>Veri</th>
+<th>Nerede durur</th>
+<th>Kim erişir</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Parça fotoğrafları ve bunlardan çıkarılan kesimler</td>
+<td>Cihazınızdaki uygulama alanı</td>
+<td>Siz</td>
+</tr>
+<tr>
+<td>Parçalar, kategori, renk, marka, fiyat, notlar</td>
+<td>Cihazınızdaki şifreli veritabanı</td>
+<td>Siz</td>
+</tr>
+<tr>
+<td>Kombinler, giyim günlüğü, takvim, istatistikler</td>
+<td>Cihazınızdaki şifreli veritabanı</td>
+<td>Siz</td>
+</tr>
+<tr>
+<td>Önerilere verdiğiniz tepkiler ("Beğendim", "Bunu beğenmedim", "Başka") ve bunlardan kurulan zevk modeli (Plus)</td>
+<td>Cihazınızdaki şifreli veritabanı</td>
+<td>Siz</td>
+</tr>
+<tr>
+<td>Tenu'ya kaydettiğiniz bağlantılar</td>
+<td>Cihazınızdaki şifreli veritabanı</td>
+<td>Siz</td>
+</tr>
+<tr>
+<td>Ayarlar: dil, seçilen şehir, tanıtım ekranı durumu, önbellekteki Plus durumu</td>
+<td>Cihazınızdaki uygulama tercihleri</td>
+<td>Siz</td>
+</tr>
+</tbody>
+</table>
+<p>Veritabanı, iOS Anahtar Zinciri'nde ya da Android Keystore'da saklanan rastgele 256 bitlik bir anahtarla şifrelenir.</p>
+<p><strong>Fotoğraf işleme.</strong> Parça eklerken sistemin fotoğraf seçicisi Tenu'ya yalnız seçtiğiniz fotoğrafı verir. Arka plan silme cihazda, Apple Vision (iOS) ya da Google ML Kit (Android) ile yapılır. Kombin fotoğrafını parçalara ayırma işi, uygulamayla birlikte gelen küçük bir modelle yapılır. Fotoğraflar hiçbir yere yüklenmez.</p>
+<p><strong>Öneriler.</strong> Günlük öneri ve Plus'taki öğrenen öneri, cihazınızda, kendi giyim günlüğünüzden ve tepkilerinizden hesaplanır. Bunun için hiçbir yere veri gönderilmez.</p>
+<h2>4. Cihazınızdan çıkanlar</h2>
+<h3>4.1 Hava durumu (MET Norway)</h3>
+<p>Havaya uygun kombin önerebilmek için Tenu, Norveç Meteoroloji Enstitüsü'nden (MET Norway, <code>api.met.no</code>) tahmin ister. İstek telefonunuzdan doğrudan, HTTPS ile gider ve şunları içerir:</p>
+<ul>
+<li>koordinat: "yaklaşık konumumu kullan"a dokunursanız cihazınızın iki ondalığa yuvarlanmış yaklaşık konumu (yaklaşık 1 km), ya da uygulamadaki listeden seçtiğiniz şehrin koordinatı;</li>
+<li>her internet isteğinde bulunan teknik veriler: IP adresiniz ve sizi değil Tenu'yu tanıtan bir uygulama kimliği (User-Agent).</li>
+</ul>
+<p>Tenu konumu yalnız siz istediğinizde, yalnız uygulama kullanılırken ister; arka planda hiçbir zaman istemez. Yanıtlar cihazınızda önbelleğe alınır, bu yüzden istekler seyrektir. Bu istekler bize ulaşmaz. MET Norway bağımsız bir alıcıdır ve olağan sunucu kayıtları tutabilir; gizlilik bilgisi: https://www.met.no/en/About-us/privacy. Konum paylaşmaz ve şehir seçmezseniz hava isteği yapılmaz; öneriler havasız çalışır.</p>
+<h3>4.2 Bağlantı önizlemesi</h3>
+<p>Tenu'ya bir web adresi paylaşırsanız (örneğin bir ürün sayfası), uygulama sayfanın başlığını ve görselini okumak için cihazınızdan o siteye tek bir istek gönderir. O site, ziyaret ettiğiniz her site gibi IP adresinizi görür. İsteği ve adresi biz görmeyiz.</p>
+<h3>4.3 Satın alma (Apple, Google)</h3>
+<p>Tenu Plus, App Store ya da Google Play üzerinden satın alınır. Ödemeyi Apple ya da Google kendi gizlilik politikasına göre işler. Kart ve ödeme bilgilerinizi hiçbir zaman görmeyiz. Uygulama yalnız cihazınızdaki mağaza altyapısına Plus aboneliğinin etkin olup olmadığını sorar ve yanıtı (durum ve bitiş tarihi) uygulama tercihlerinde tutar.</p>
+<p>Apple ve Google bize, sizi tanımlamayan toplu satış ve indirme raporları sunabilir.</p>
+<h3>4.4 Oluşturduğunuz yedekler</h3>
+<p>Ayarlar &gt; Yedekle, tek bir ZIP dosyası yazar (verileriniz ve görseller; isterseniz AES-256 parolasıyla korunur) ve sistemin paylaşım menüsüne verir. Nereye gideceğine siz karar verirsiniz: Dosyalar, bir bulut sürücüsü, e-posta, başka bir cihaz. Dosya bize ulaşmaz. Dosyayı ve parolasını elinde tutan herkes içeriğini okuyabilir; unutulan parolayı kurtaramayız.</p>
+<h3>4.5 Platform hizmetleri</h3>
+<ul>
+<li><strong>Android, Google ML Kit:</strong> Android'de arka plan silme Google ML Kit ile yapılır; ML Kit, ilk kullanımda modelini Google Play hizmetleri üzerinden indirebilir. Fotoğraflarınız cihazda işlenir ve bu özellik nedeniyle Google'a gönderilmez. İndirme sırasında Google'ın yaptığı işleme, ML Kit koşullarına ve Google gizlilik politikasına tabidir.</li>
+<li><strong>iOS cihaz yedeği:</strong> iCloud Yedekleme ya da bilgisayar yedeği kullanıyorsanız Apple, kendi ayarlarınıza göre Tenu'nun uygulama verisini yedeğe dahil edebilir. Tenu'nun Android sürümü Android'in otomatik yedeklemesinin dışında tutulmuştur.</li>
+</ul>
+<h2>5. İzinler</h2>
+<table>
+<thead>
+<tr>
+<th>İzin</th>
+<th>Ne zaman</th>
+<th>Neden</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Yaklaşık konum (isteğe bağlı)</td>
+<td>Yalnız "yaklaşık konumumu kullan"a dokunduğunuzda</td>
+<td>Öneriler için hava tahmini</td>
+</tr>
+<tr>
+<td>Fotoğraflar</td>
+<td>Sistem seçicisi üzerinden, her seferinde seçtiğiniz tek fotoğraf</td>
+<td>Parça ekleme</td>
+</tr>
+<tr>
+<td>İnternet</td>
+<td>4.1 – 4.3</td>
+<td>Hava, bağlantı önizlemesi, mağaza</td>
+</tr>
+</tbody>
+</table>
+<p>Tenu hassas konum, kişiler, mikrofon, izleme izni ya da fotoğraf kitaplığının tamamına erişim istemez.</p>
+<h2>6. İşleme amaçları ve hukuki sebepler</h2>
+<table>
+<thead>
+<tr>
+<th>İşleme</th>
+<th>Amaç</th>
+<th>Hukuki sebep (KVKK / GDPR)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gardırop verinizin cihazınızda saklanması</td>
+<td>Uygulamanın sunulması</td>
+<td>Sözleşmenin kurulması ve ifası (KVKK m.5/2-c; GDPR m.6/1-b); büyük ölçüde yalnız sizin denetiminizde</td>
+</tr>
+<tr>
+<td>Yaklaşık konumun ya da şehir koordinatının MET Norway'e gönderilmesi</td>
+<td>Havaya uygun öneri</td>
+<td>Konum düğmesine dokunarak ya da şehir seçerek verdiğiniz açık rıza (KVKK m.5/1; GDPR m.6/1-a); Ayarlar'dan ya da cihaz ayarlarından dilediğiniz an geri alabilirsiniz</td>
+</tr>
+<tr>
+<td>Bağlantı önizlemesinin alınması</td>
+<td>Kaydettiğiniz bağlantının başlık ve görselini göstermek</td>
+<td>Sözleşmenin ifası (KVKK m.5/2-c; GDPR m.6/1-b)</td>
+</tr>
+<tr>
+<td>Abonelik durumunun mağazadan sorulması</td>
+<td>Plus'ın açılması</td>
+<td>Sözleşmenin ifası (KVKK m.5/2-c; GDPR m.6/1-b)</td>
+</tr>
+</tbody>
+</table>
+<p>Veriler tamamen otomatik yollarla, yukarıdaki sınırlı kapsamda işlenir. Hakkınızda hukuki ya da benzer ölçüde önemli sonuç doğuran otomatik karar verilmez, profil çıkarılmaz. Öneri mantığı cihazınızda çalışır ve yalnız kombin seçer.</p>
+<h2>7. Alıcılar ve yurt dışına aktarım</h2>
+<p>Gardırop verinizi alan bir veri işleyenimiz yoktur; çünkü biz de almıyoruz. Alıcılar yalnız 4. bölümdekilerdir: MET Norway (Norveç; Avrupa Ekonomik Alanı üyesi), paylaştığınız bağlantının arkasındaki web sitesi ve mağazanız olarak Apple ya da Google. Bu istekler, bulunduğunuz yere göre ülkenizin dışına çıkar. Hava isteği yalnız siz uygulamada bir konum seçtiğinizde ya da "yaklaşık konumumu kullan"a dokunduğunuzda gönderilir; konum seçmezseniz yurt dışına hiçbir istek gitmez ve konumu Ayarlar'dan istediğiniz zaman kaldırabilirsiniz.</p>
+<h2>8. Saklama süresi</h2>
+<ul>
+<li><strong>Cihazınızda:</strong> siz silene ya da uygulamayı kaldırana kadar. Arşivlemek parçayı gizler; silmek kaldırır.</li>
+<li><strong>Bizde:</strong> hiçbir şey; çünkü elimizde veri yok. Bize e-posta yazarsanız yazışmayı 12 ay boyunca saklar, sonra sileriz.</li>
+<li><strong>MET Norway, web siteleri, Apple, Google:</strong> kendi politikalarına göre.</li>
+</ul>
+<h2>9. Haklarınız</h2>
+<p>KVKK m.11 uyarınca veri sorumlusuna başvurarak şunları talep edebilirsiniz:</p>
+<ul>
+<li>kişisel verinizin işlenip işlenmediğini öğrenme, işlenmişse bilgi isteme;</li>
+<li>işlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme;</li>
+<li>yurt içinde ya da yurt dışında aktarıldığı üçüncü kişileri bilme;</li>
+<li>eksik ya da yanlış işlenmişse düzeltilmesini, şartları varsa silinmesini ya da yok edilmesini isteme ve bunların aktarıldığı üçüncü kişilere bildirilmesini isteme;</li>
+<li>münhasıran otomatik sistemlerle analiz sonucunda aleyhinize bir sonuç çıkmasına itiraz etme;</li>
+<li>kanuna aykırı işleme nedeniyle zarara uğramışsanız zararın giderilmesini isteme.</li>
+</ul>
+<p>GDPR ya da Birleşik Krallık GDPR'ı kapsamındaysanız erişim, düzeltme, silme, kısıtlama, itiraz, veri taşınabilirliği ve rızayı geri alma haklarınız; Kaliforniya'da yaşıyorsanız CCPA/CPRA kapsamındaki haklarınız vardır. Kişisel bilgi satmayız, davranışsal reklam için paylaşmayız; haklarınızı kullandığınız için size farklı davranmayız.</p>
+<p>Uygulamada veriniz zaten sizin elinizdedir:</p>
+<ul>
+<li><strong>Erişim ve taşınabilirlik:</strong> Ayarlar &gt; Yedekle her şeyi dışa aktarır; içinde okunabilir bir <code>summary.csv</code> de vardır.</li>
+<li><strong>Düzeltme ve silme:</strong> her kaydı uygulamada düzenleyebilir ya da silebilirsiniz; uygulamayı kaldırmak cihazdaki verisini siler.</li>
+<li><strong>Rızayı geri alma:</strong> cihaz ayarlarından Tenu'nun konum iznini kapatın; bundan sonra yalnız sizin seçtiğiniz şehir kullanılır.</li>
+</ul>
+<p>Gardırop verinizi sizin yerinize bulamaz, dışa aktaramaz ya da silemeyiz; çünkü elimizde değildir. Diğer talepleriniz için <a href="https://github.com/Cankocacik/tenu/issues">https://github.com/Cankocacik/tenu/issues</a> adresine başvurabilirsiniz; başvurunuzu en geç 30 gün içinde ücretsiz yanıtlarız (GDPR kapsamında bir ay, CCPA kapsamında 45 gün). Yanıtı yetersiz bulursanız Kişisel Verileri Koruma Kurulu'na ya da bulunduğunuz ülkenin veri koruma otoritesine şikâyette bulunabilirsiniz.</p>
+<h2>10. Çocuklar</h2>
+<p>Tenu, 13 (yerel hukukun gerektirdiği yerde 16) yaşından küçük çocuklara yönelik değildir. Çocuklar dahil hiç kimseden bilerek kişisel veri toplamayız.</p>
+<h2>11. Fotoğraflarınızdaki başka kişiler</h2>
+<p>Eklediğiniz bir fotoğrafta başka biri görünüyorsa o fotoğraf da diğerleri gibi cihazınızda kalır. Lütfen yalnız kullanmaya hakkınız olan fotoğrafları ekleyin.</p>
+<h2>12. Güvenlik</h2>
+<p>Şifreli veritabanı, anahtarın cihazın güvenli deposunda tutulması, her istekte HTTPS, yedeklerde isteğe bağlı parola. Hiçbir yöntem kusursuz değildir: cihazınızın kilidini açabilen herkes uygulamayı açabilir; parolasız yedek dosyasını elinde tutan herkes okuyabilir.</p>
+<h2>13. Değişiklikler</h2>
+<p>Uygulama bu metni etkileyecek biçimde değişirse (örneğin ileride isteğe bağlı bir eşitleme özelliği eklenirse), değişiklik yayımlanmadan önce bu sayfayı ve yürürlük tarihini güncelleriz; önemli değişiklikleri uygulama içinde de duyururuz.</p>
+<h2>14. İletişim</h2>
+<p>Tenu<br />
+İletişim: <a href="https://github.com/Cankocacik/tenu/issues">https://github.com/Cankocacik/tenu/issues</a></p>
+<p>Bu metin Türkçe ve İngilizce yayımlanır. İki sürüm arasında fark olursa, ülkenizin hukuku aksini gerektirmedikçe İngilizce sürüm esas alınır.</p></main>
+<footer><a href="/tenu/privacy/">Privacy</a> · <a href="/tenu/terms/">Terms</a> · <a href="https://github.com/Cankocacik/tenu/issues">Contact</a></footer>
+</body></html>

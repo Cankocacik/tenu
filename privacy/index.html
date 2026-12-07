@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tenu Privacy Policy</title><link rel="icon" href="/tenu/icon.png"><link rel="stylesheet" href="/tenu/style.css"></head>
+<body><header><a href="/tenu/" class="brand"><img src="/tenu/icon.png" alt="" width="32" height="32">Tenu</a>
+<nav><a href="/tenu/privacy/tr/">Türkçe</a></nav></header>
+<main><h1>Tenu Privacy Policy</h1>
+<p>Effective date: 7 December 2026</p>
+<p>Tenu is a wardrobe, outfit and wear-tracking app for iOS and Android. This policy explains what happens to your data when you use it.</p>
+<h2>1. The short version</h2>
+<ul>
+<li>Your photos, pieces, outfits, wear log, prices and notes are stored on your device, in an encrypted database. We have no server and never receive them.</li>
+<li>There is no account and no sign-in.</li>
+<li>The app contains no analytics, advertising, tracking or crash-reporting SDK.</li>
+<li>Tenu does not scan your photo library. It only works on a photo you pick, and it processes that photo on your device.</li>
+<li>The app contacts the internet in the few cases listed in section 4. The main one is the weather forecast: an approximate position goes straight from your phone to the Norwegian Meteorological Institute.</li>
+<li>We do not sell or share personal data, and we do not use it for advertising or to train models.</li>
+</ul>
+<h2>2. Who is responsible</h2>
+<p>Tenu ("we") publishes Tenu and is the data controller for the limited processing described here, to the extent the law treats us as one.</p>
+<p>Contact: <a href="https://github.com/Cankocacik/tenu/issues">https://github.com/Cankocacik/tenu/issues</a></p>
+<h2>3. What stays on your device</h2>
+<table>
+<thead>
+<tr>
+<th>Data</th>
+<th>Where it is</th>
+<th>Who can access it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Photos of your pieces and the cut-outs made from them</td>
+<td>App storage on your device</td>
+<td>You</td>
+</tr>
+<tr>
+<td>Pieces, categories, colours, brands, prices, notes</td>
+<td>Encrypted database on your device</td>
+<td>You</td>
+</tr>
+<tr>
+<td>Outfits, wear log, calendar, statistics</td>
+<td>Encrypted database on your device</td>
+<td>You</td>
+</tr>
+<tr>
+<td>Your reactions to suggestions (Like, "Not this", "Another") and the taste model built from them (Plus)</td>
+<td>Encrypted database on your device</td>
+<td>You</td>
+</tr>
+<tr>
+<td>Links you saved into Tenu</td>
+<td>Encrypted database on your device</td>
+<td>You</td>
+</tr>
+<tr>
+<td>Settings: language, chosen city, onboarding state, cached Plus status</td>
+<td>App preferences on your device</td>
+<td>You</td>
+</tr>
+</tbody>
+</table>
+<p>The database is encrypted with a random 256-bit key kept in the iOS Keychain or Android Keystore.</p>
+<p><strong>Photo processing.</strong> When you add a piece, the system photo picker hands Tenu only the photo you chose. Background removal runs on the device with Apple Vision (iOS) or Google ML Kit (Android). Splitting an outfit photo into pieces uses a small model bundled with the app. Photos are not uploaded.</p>
+<p><strong>Suggestions.</strong> The daily suggestion and the learning suggestion in Plus are calculated on your device from your own wear log and reactions. Nothing is sent anywhere to produce them.</p>
+<h2>4. What leaves your device</h2>
+<h3>4.1 Weather (MET Norway)</h3>
+<p>To suggest outfits that fit the weather, Tenu asks the Norwegian Meteorological Institute (MET Norway, <code>api.met.no</code>) for a forecast. The request is sent directly from your phone over HTTPS and contains:</p>
+<ul>
+<li>coordinates: either your device's approximate location rounded to two decimals (about 1 km), if you tap "use my approximate location", or the coordinates of the city you picked from the list in the app;</li>
+<li>technical data every internet request carries, such as your IP address and an app identifier (User-Agent) that names Tenu, not you.</li>
+</ul>
+<p>Tenu asks for location only when you tell it to, only while the app is in use, and never in the background. Answers are cached on your device, so requests are infrequent. We do not receive these requests. MET Norway is an independent recipient and may keep ordinary server logs; see its privacy information at https://www.met.no/en/About-us/privacy. If you neither share your location nor pick a city, no weather request is made and suggestions work without weather.</p>
+<h3>4.2 Link previews</h3>
+<p>If you share a web address into Tenu (for example a product page), the app makes one request from your device to that website to read the page's title and image. That website sees your IP address like any site you visit. We do not see the request or the address.</p>
+<h3>4.3 Purchases (Apple, Google)</h3>
+<p>Tenu Plus is bought through the App Store or Google Play. Apple or Google processes the payment under its own privacy policy. We never see your card or payment details. The app only asks the store framework on your device whether a Plus subscription is active and keeps that answer (status and end date) in the app's preferences.</p>
+<p>Apple and Google may give us aggregated sales and download reports that do not identify you.</p>
+<h3>4.4 Backups you create</h3>
+<p>Settings &gt; Back up writes a single ZIP file (your data and images, optionally protected with an AES-256 password) and hands it to the system share sheet. You decide where it goes: Files, a cloud drive, e-mail, another device. We never receive it. Whoever holds the file and its password can read it, and we cannot recover a forgotten password.</p>
+<h3>4.5 Platform services</h3>
+<ul>
+<li><strong>Android, Google ML Kit:</strong> background removal on Android uses Google ML Kit, which may download its model through Google Play services the first time it is used. Your photos are processed on the device and are not sent to Google by this feature. Google's handling of the download is described in the ML Kit terms and Google's privacy policy.</li>
+<li><strong>iOS device backup:</strong> if you use iCloud Backup or a computer backup, Apple may include Tenu's app data in it under your Apple settings. Tenu's Android version is excluded from Android's automatic backup.</li>
+</ul>
+<h2>5. Permissions</h2>
+<table>
+<thead>
+<tr>
+<th>Permission</th>
+<th>When</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Approximate location (optional)</td>
+<td>Only when you tap "use my approximate location"</td>
+<td>Weather forecast for suggestions</td>
+</tr>
+<tr>
+<td>Photos</td>
+<td>Through the system picker, one chosen photo at a time</td>
+<td>Adding pieces</td>
+</tr>
+<tr>
+<td>Internet</td>
+<td>Sections 4.1 to 4.3</td>
+<td>Weather, link preview, store</td>
+</tr>
+</tbody>
+</table>
+<p>Tenu does not ask for precise location, contacts, microphone, tracking permission or full photo-library access.</p>
+<h2>6. Purposes and legal bases</h2>
+<table>
+<thead>
+<tr>
+<th>Processing</th>
+<th>Purpose</th>
+<th>Legal basis (GDPR / UK GDPR)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Storing your wardrobe data on your device</td>
+<td>Providing the app</td>
+<td>Performance of our contract with you (Art. 6(1)(b)); largely under your sole control</td>
+</tr>
+<tr>
+<td>Sending approximate location or city coordinates to MET Norway</td>
+<td>Weather-aware suggestions</td>
+<td>Your consent, given by tapping the location button or picking a city (Art. 6(1)(a)); you can withdraw it at any time in Settings or your device settings</td>
+</tr>
+<tr>
+<td>Fetching a link preview</td>
+<td>Showing the title and image of a link you saved</td>
+<td>Performance of contract (Art. 6(1)(b))</td>
+</tr>
+<tr>
+<td>Checking subscription status with the store</td>
+<td>Unlocking Plus</td>
+<td>Performance of contract (Art. 6(1)(b))</td>
+</tr>
+</tbody>
+</table>
+<p>We do not make automated decisions with legal or similarly significant effects, and we do not profile you. The suggestion logic runs on your device and only picks outfits.</p>
+<h2>7. Recipients and international transfers</h2>
+<p>We have no processors that receive your wardrobe data, because we do not receive it ourselves. The only recipients are those in section 4: MET Norway (Norway, a member of the European Economic Area), the website behind a link you share, and Apple or Google as your store. Depending on where you live, those requests leave your country.</p>
+<h2>8. How long data is kept</h2>
+<ul>
+<li><strong>On your device:</strong> until you delete it or remove the app. Archiving a piece hides it; deleting removes it.</li>
+<li><strong>By us:</strong> nothing, because we hold nothing. If you e-mail us, we keep the correspondence for 12 months and then delete it.</li>
+<li><strong>By MET Norway, websites, Apple, Google:</strong> under their own policies.</li>
+</ul>
+<h2>9. Your rights</h2>
+<p>Depending on where you live (for example under the GDPR, UK GDPR, Turkey's KVKK or California's CCPA/CPRA), you may have the right to access, correct, delete, restrict, object to or port your data, to withdraw consent, and to complain to a supervisory authority.</p>
+<p>In practice your data is in your hands:</p>
+<ul>
+<li><strong>Access and portability:</strong> Settings &gt; Back up exports everything, including a readable <code>summary.csv</code>.</li>
+<li><strong>Correction and deletion:</strong> edit or delete any item in the app; removing the app deletes its data from the device.</li>
+<li><strong>Withdrawing consent:</strong> turn off location for Tenu in your device settings; from then on only a city you pick yourself is used.</li>
+</ul>
+<p>We cannot look up, export or delete your wardrobe data for you, because we do not have it. For anything else, write to <a href="https://github.com/Cankocacik/tenu/issues">https://github.com/Cankocacik/tenu/issues</a>; we answer within the period the law sets (one month under the GDPR, 30 days under the KVKK, 45 days under the CCPA).</p>
+<p><strong>California residents:</strong> we do not sell personal information and do not share it for cross-context behavioural advertising. We will not discriminate against you for exercising your rights.</p>
+<p><strong>Turkey residents:</strong> you have the rights listed in Article 11 of Law No. 6698 (KVKK); the Turkish version of this policy sets them out.</p>
+<h2>10. Children</h2>
+<p>Tenu is not directed to children under 13 (16 where local law requires). We do not knowingly collect personal data from anyone, including children.</p>
+<h2>11. Other people in your photos</h2>
+<p>If a photo you add shows another person, it stays on your device like the rest. Please only add photos you are entitled to use.</p>
+<h2>12. Security</h2>
+<p>Encrypted database, key in the device's secure storage, HTTPS for every request, optional password on backups. No method is perfect: anyone who can unlock your device can open the app, and a backup file without a password is readable by whoever has it.</p>
+<h2>13. Changes</h2>
+<p>If the app changes in a way that affects this policy (for example, if an optional sync feature were ever added), we will update this page and the effective date before the change ships, and tell you in the app when the change is material.</p>
+<h2>14. Contact</h2>
+<p>Tenu<br />
+Contact: <a href="https://github.com/Cankocacik/tenu/issues">https://github.com/Cankocacik/tenu/issues</a></p>
+<p>This policy is available in English and Turkish. If the two versions differ, the English version prevails, unless the law of your country requires otherwise.</p></main>
+<footer><a href="/tenu/privacy/">Privacy</a> · <a href="/tenu/terms/">Terms</a> · <a href="https://github.com/Cankocacik/tenu/issues">Contact</a></footer>
+</body></html>
