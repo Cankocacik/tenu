@@ -17,3 +17,5 @@ footer{padding-top:24px;padding-bottom:40px;margin-top:40px;border-top:1px solid
 .lead{font-size:20px}
 .cols{display:grid;gap:24px;grid-template-columns:1fr 1fr}
 @media(max-width:640px){.cols{grid-template-columns:1fr}}
+.appstore{display:inline-block;background:var(--ink);color:var(--paper);text-decoration:none;font-weight:600;padding:10px 20px;border-radius:10px}
+.appstore:hover{background:var(--red)}
